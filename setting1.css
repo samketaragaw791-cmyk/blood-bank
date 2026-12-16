@@ -1,0 +1,278 @@
+
+#container {
+		border-radius:0px;
+		border:2px solid white;
+		background:#F0F8FF;
+		width:79.25%;
+		margin-top: 20px;
+		height:850px;
+		margin-left:135px;
+		}
+#content{
+			width:1050px;
+			height:630px;
+			background:#F0F8FF;
+			color: #061fac;
+			border-radius: 5px;
+			margin-left:0px;
+			margin-top:6px;
+		}
+		#content1 
+		{
+			 float: center;
+		}
+#content h1{
+			font-size:3em;
+			color:#060000;
+			text-align:center;
+			margin:10px;
+			}
+#content h2{
+			font-size:20;
+			color:#090000;
+			margin:20px;
+			}
+#content p{
+			font-size:18px;
+            text-decoration: none;
+            text-justify: auto;
+            color:#040404;
+			margin:1px;
+			}
+ 
+#sideleft
+        {
+			margin-top:3%;
+			margin-left:3%;
+	 border-radius:10px ;
+	 width:220px;	
+	 height:420px;
+	 float:left;
+	 color: #f8f5fe;
+	 background: url(image/k.png);
+	 background-size: cover;
+	 border:2px solid #147d98;
+	 text-decoration:none;
+	 font-size:20px;
+              }
+				
+	#sideleft a
+                    {
+    color:#fcfbff;
+    text-decoration:none;
+              }		
+#scrol {
+    color:#f7f8ff;
+    margin-top: 90px;
+    margin-left: 90px;
+    margin-bottom:-3px;
+   }       
+   
+/*menu*/
+*
+{
+margin:0px;
+padding:0px;
+}
+#menu ul
+{
+list-style:none;
+background-color:#424766;
+margin-left: 8px;
+font-family: times new roman;
+}
+#menu ul li
+{
+background-color:#424766;
+margin:0px;
+width:143px;
+height:35px;
+font-size: 17px;
+font-family: times new roman;
+line-height:30px;
+border:1px solid #005ebb;
+
+margin-left: 1px;
+text-align:center;
+text-transform:capitalize;
+float:left;
+position:relative;
+border-radius:2px;
+}
+#menu ul li a
+{
+text-decoration:none;
+color:#fff9f9;
+display:block;
+}
+#menu ul li a:hover
+{
+background-color:#8B4513;
+color: #f4ffff;
+border-radius:7px;
+margin-left:1px;
+}
+#menu ul ul
+{
+position:absolute;
+padding:7px;
+margin-left:-8px;
+display:none;
+}
+#menu ul li:hover > ul
+{
+ display:block;
+}
+#menu ul ul ul li 
+{
+margin-left:152px;
+top:-35px;
+}
+
+/* sidemenu*/
+
+			.dropdown {
+			position: relative;
+			font-family: Nyala;
+			display: block;
+			
+			color: white;
+			width:200px;
+			height:150px;
+			margin-top:10px;
+			border-radius:15px;
+			border-color: 15px #0ea524;
+			font-size: 25px;
+			transition: all 0.5s;
+			cursor: pointer;
+			border-radius: 4px;
+			cursor: pointer;
+			}
+			.dropdown-content {
+			position: absolute;
+			right:0px;
+			background-color: #424766;
+			border-radius:7px;
+			width:200px;
+			height:250px;
+			font-family: Nyala;
+			line-height: 5px;
+			z-index: 1;
+			}
+			.dropdown-content a {
+			color: black;
+			padding:20px;
+			font-size: 20px;
+			font-family: Nyala;
+			text-decoration: none;
+			color: #804bed;
+			display: block;
+			
+			}
+			.dropdown-content a:hover {
+			font-family: Nyala;
+			background-color: #8B4513;
+			color: #fffbfb;
+			}
+			.dropdown:hover .dropdown-content {
+			display: block;
+			background-color:#424766; 
+			font-family: Nyala;
+			text-shadow: 10px;             
+			color: #ebfafe;
+			margin-left:180px;
+			}
+			#footer {
+	line-height:50px;
+	border:2px solid blueblak;
+	width:1056px;
+	height:60px;
+	background-color:#110000;
+	margin-bottom: 1%;
+	margin-left:0%;
+	margin-top:5px;
+	margin-right:0%;
+	text-decoration: none;
+	font-size:20px;
+    text-align:center;
+	color:#fffbfc;
+	border-top-left-radius:4px;
+	border-top-right-radius:4px;
+	float:bottom;
+		}
+		.money-in li{
+	display:inline-block;
+	width: 30%;
+  margin-right: 1%;
+  margin-left: 1%;
+}
+.money h3{
+	color:#7db122;
+	font-size:1.4em;
+	
+	font-weight:600;
+	 padding: 0 0 0.5em;
+}
+ .slide
+{
+
+border:1px solid white;
+border-radius:0px;
+height:300px;
+margin:15px auto;
+padding:0px;
+background:white;
+width:650px;
+}
+
+.slideshow
+{ width: 650px;
+  height: 300px;
+  margin-top: 0px;
+  float: left;
+   border:1px solid white;
+  }  
+  
+/* styling for the slideshow on the homepage */
+ul.slideshow {
+  list-style: none;
+  width: 650px;
+  height: 300px;
+  overflow: hidden;
+  position: relative;
+  margin: 0;}
+  
+ul.slideshow li {
+  position: absolute;
+  margin: 0;
+  padding: 0;
+  left: 0;
+  right: 0;}
+ 
+ul.slideshow li.show {
+  z-index: 500;}
+  ul img {
+  border: none;}
+ 
+#slideshow-caption {
+  width: 650px;
+  height: 42px;
+  position: absolute;
+  bottom: 0;
+  left: 0; 
+  z-index: 500;}
+ 
+#slideshow-caption .slideshow-caption-container {
+  padding: 10px 25px 10px 25px; 
+  background: transparent url(../images/transparent.png) repeat;  
+  z-index: 1000;}
+ 
+#slideshow-caption p {
+  padding: 0;
+  font: normal 130% arial, sans-serif;
+  color: #FFF;
+  text-shadow: 1px 1px #000;}
+  table{
+	  border-collapse:collapse;
+  }
+ 
