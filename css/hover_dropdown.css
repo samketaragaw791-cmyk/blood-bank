@@ -1,0 +1,125 @@
+/*
+#drop{
+	height: 39px;
+	font: 12px Geneva, Arial, Helvetica, sans-serif;
+	background: #3AB3A9;
+	border: 1px solid #30A097;	
+	border-radius: 3px;
+	min-width:500px;
+	margin-left: 0px;
+	padding-left: 0px;
+}	*/
+
+#drop li{
+	list-style: none;
+	display: block;
+	float: left;
+	height: 40px;
+	position: relative;
+	border-right: 1px solid #68ABBA;
+	border-left: 1px solid #68ABBA;
+	
+}
+
+#drop li a{
+	padding: 0px 10px 0px 30px;
+	margin: 0px 0;
+	line-height: 40px;
+	text-decoration: none;
+	/*border-right: 1px solid #389E96;*/
+	height: 40px;
+	color: #FFF;
+	text-shadow: 1px 1px 1px #66696B;
+	
+}
+
+#drop ul{
+	background: #f2f5f6; 
+	padding: 0px;
+	border-bottom: 1px solid #DDDDDD;
+	border-right: 1px solid #DDDDDD;
+	border-left:1px solid #DDDDDD;
+	border-radius: 0px 0px 3px 3px;
+	box-shadow: 2px 2px 3px #ECECEC;
+	-webkit-box-shadow: 2px 2px 3px #ECECEC;
+    -moz-box-shadow:2px 2px 3px #ECECEC;
+	width:170px;
+
+}
+/*#drop .site-name,#drop .site-name:hover{
+	padding-left: 10px;
+	padding-right: 10px;
+	color: #FFF;
+	text-shadow: 1px 1px 1px #66696B;
+	font: italic 20px/38px Georgia, "Times New Roman", Times, serif;
+	background: url(images/saaraan.png) no-repeat 10px 5px;
+	width: 160px;
+	border-right: 1px solid #52BDB5;
+}*/
+#drop .site-name a{
+	width: 129px;
+	overflow:hidden;
+}
+#drop li.user{
+	background: url(images/facebook.png) no-repeat 9px 12px;
+	margin-left: 980px;
+}
+#drop li.user:hover  {
+	background: url(images/facebook.png) no-repeat 9px 12px #D3F4FB;
+	border-radius: 3px 3px 0px 0px;
+}
+
+#drop li:hover{
+	background: #3BA39B;
+}
+#drop li a{
+	display: inline;
+}
+#drop ul li {
+	border-right:none;
+	border-bottom:1px solid #DDDDDD;
+	width:170px;
+	height:39px;
+}
+#drop ul li a {
+	border-right: none;
+	color:#6791AD;
+	text-shadow: 1px 1px 1px #FFF;
+	border-bottom:1px solid #FFFFFF;
+}
+#drop ul li:hover{background:#DFEEF0;}
+#drop ul li:last-child { border-bottom: none;}
+#drop ul li:last-child a{ border-bottom: none;}
+/* Sub menus */
+#drop ul{
+	display: none;
+	visibility:visible;
+	position: absolute;
+	top: 40px;
+}
+
+/* Third-level menus */
+#drop ul ul{
+	top: 0px;
+	left:170px;
+	display: none;
+	visibility:hidden;
+	border: 1px solid #DDDDDD;
+}
+/* Fourth-level menus */
+#drop ul ul ul{
+	top: 0px;
+	left:170px;
+	display: none;
+	visibility:hidden;
+	border: 1px solid #DDDDDD;
+}
+
+#drop ul li{
+	display: block;
+	visibility:visible;
+}
+#drop li:hover > ul{
+	display: block;
+	visibility:visible;
+}
